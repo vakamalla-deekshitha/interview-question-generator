@@ -1,3 +1,3 @@
 # interview-question-generator
 
-Initial repository setup.
+Complete project details.
